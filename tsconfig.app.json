@@ -22,9 +22,9 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
-    "ignoreDeprecations": "6.0",
+   
 
-    "baseUrl": ".",
+    /* Paths */
     "paths": {
       "@/*": [
         "./src/*"
