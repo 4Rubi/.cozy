@@ -32,7 +32,17 @@ body, html {
   max-width: none;
   scroll-snap-type: y mandatory;
   overflow-y: scroll;
-  height: 100svh;
+  ;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #82667f8f;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 .page {
   scroll-snap-align: start;
@@ -59,11 +69,12 @@ p {
 
 .navigation {
   color: #ffffff;
+  
   text-decoration: none;
   font-family: "special gothic expanded one", sans-serif;
   margin: 1 1rem;
 }
-li::after {
+li:after {
   content: '';
   display: block;
   width: 0;
@@ -71,23 +82,18 @@ li::after {
   background: #f4d8f5;
   transition: width .3s;
 }
-li:hover::after {
+
+li:hover:after {
   width: 100%;
   transition: width .3s;
 }
+
 .webtitle {
   color: #fbf7fc;;
   text-shadow: 2px 2px 4px #000000;
   margin-left: 1rem;
 }
-.hero {
-  background-color: #000000;
-  color: #e7e;
-  font-family: 'Special Gothic Expanded One', cursive;
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+
 button {
   font-family: 'Indie Flower', cursive;
   background-color: #82667f8f;
